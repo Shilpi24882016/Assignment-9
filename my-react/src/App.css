@@ -1,0 +1,23 @@
+* {
+    padding: 0;
+    margin: 0;
+    text-decoration: none;
+}
+h1 {
+    background-color: violet;
+    padding-left: 2rem;
+    text-transform: uppercase;
+}
+
+h2{
+    color: green;
+}
+
+
+main {
+    padding-left: 2rem;
+}
+
+footer {
+    background-color: violet;
+}
